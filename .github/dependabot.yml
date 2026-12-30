@@ -1,0 +1,26 @@
+version: 2
+updates:
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 3
+
+  - package-ecosystem: "nuget"
+    directory: "/ChessSharp.Web"
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 3
+    groups:
+      blazor-packages:
+        patterns:
+          - "Microsoft.AspNetCore.Components.WebAssembly*"
+        update-types:
+          - "minor"
+          - "patch"
+
+  - package-ecosystem: "nuget"
+    directory: "/ChessSharp.Tests"
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 3
