@@ -51,7 +51,7 @@ jobs:
           cp coveragereport/badge_linecoverage.svg badges/coverage.svg
 
       - name: Upload coverage report artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: coverage-report
           path: coveragereport
